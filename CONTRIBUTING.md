@@ -14,7 +14,7 @@ Before asking any questions, please have a look at our [Wiki](https://wiki.lfedg
 
 If your question concerns the code of a project, then you should create a [new issue] in the relevant project's repository.
 
-You can also join open-horizon chat channel on element and then ask your question(s) in the relevant channel of our [Element workspace](https://chat.lfx.linuxfoundation.org/#/welcome).
+You can also join the open-horizon chat channel on [Zulip](https://linuxfoundation.zulipchat.com/#narrow/channel/527924-open-horizon) and then ask your question(s) in the relevant channel.
 
 You can also checkout our [documentation website](https://open-horizon.github.io/) for better understanding of open-horizon projects.
 
