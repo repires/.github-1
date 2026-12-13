@@ -6,15 +6,28 @@ See the information about [community membership roles](https://wiki.lfedge.org/d
 | Organization Name          |
 | -------------------------- |
 | AccuKnox                   |
+| ETSI                       |
+| IBM                        |
+| Mainsail                   |
+| mimik                      |
+| Open Compute Project       |
+| Akraino                    |
+| EdgeX Foundry              |
+| Fledge                     |
+
+Emeritus Adopters
+-----------------
+
+The following organizations have previously contributed as adopters but are no longer active:
+
+| Organization Name          |
+| -------------------------- |
 | AgriRegio Projekt          |
 | Boston Dynamics            |
 | DLR (Rhineland-Palatinate) |
 | expeer                     |
-| IBM                        |
 | Intel                      |
 | Intensivate                |
-| Mainsail                   |
-| mimik                      |
 | Promare                    |
 | Samsung                    |
 | Scale Computing            |
