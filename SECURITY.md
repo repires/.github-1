@@ -7,6 +7,7 @@ This project is supported under the Linux Foundation CRA stewardship framework, 
 ## Reporting a Vulnerability
 
 Please report any potential security issues to `<open-horizon-security@lists.lfedge.org>`. This will notify the core project team who will respond accordingly.
+Bug bounty submissions are kept confidential and anonymous. Reports sent to the address above are not disclosed publicly, and the reporter's identity is withheld.
 
 ## CVE History
 
