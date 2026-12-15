@@ -5,11 +5,11 @@ See the information about [community membership roles](https://wiki.lfedge.org/d
 
 | Organization Name          |
 | -------------------------- |
-| AccuKnox                   |
-| AgriRegio Projekt          |
-| Boston Dynamics            |
-| DLR (Rhineland-Palatinate) |
-| expeer                     |
+| AccuKnox (Emeritus)        |
+| AgriRegio Projekt (Emeritus) |
+| Boston Dynamics (Emeritus) |
+| DLR (Rhineland-Palatinate) (Emeritus) |
+| expeer (Emeritus)          |
 | IBM                        |
 | Intel                      |
 | Intensivate                |
@@ -19,3 +19,8 @@ See the information about [community membership roles](https://wiki.lfedge.org/d
 | Samsung                    |
 | Scale Computing            |
 | Turnium                    |
+| EdgeOps Inc                |
+| CloudScale Systems         |
+| IoT Innovations Ltd        |
+| DataFleet Solutions        |
+| New Partner Corp           |
