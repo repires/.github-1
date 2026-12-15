@@ -13,3 +13,12 @@
 <p> We would love to accept your contributions! This project is community-built and welcomes collaboration. Contributions, updates. Contributors are expected to adhere to the <a href="https://lfprojects.org/policies/code-of-conduct/">Code of Conduct</a>.
 </p>
 
+## Support Resources
+
+For support resources, including documentation, community links, and contribution guidelines, please see [docs/SUPPORT.md](https://github.com/open-horizon/.github/blob/master/docs/SUPPORT.md).
+
+## Contributors
+
+See [CONTRIBUTORS.md](https://github.com/open-horizon/.github/blob/master/CONTRIBUTORS.md) for a list of contributors.
+See also [docs/CONTRIBUTORS.md](https://github.com/open-horizon/.github/blob/master/docs/CONTRIBUTORS.md) for detailed contributor information.
+
