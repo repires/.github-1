@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability
+    url: mailto:open-horizon-security@lists.lfedge.org
+    about: Report security vulnerabilities privately
+  - name: General Question
+    url: https://chat.lfx.linuxfoundation.org/#/room/#open_horizon:lfx.linuxfoundation.org
+    about: Ask questions in the Open Horizon Element chat
+  - name: Documentation
+    url: https://open-horizon.github.io/
+    about: Browse the Open Horizon documentation
+  - name: Wiki
+    url: https://wiki.lfedge.org/display/OH/Open+Horizon
+    about: Visit the LF Edge Wiki for Open Horizon

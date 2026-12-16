@@ -13,3 +13,14 @@
 <p> We would love to accept your contributions! This project is community-built and welcomes collaboration. Contributions, updates. Contributors are expected to adhere to the <a href="https://lfprojects.org/policies/code-of-conduct/">Code of Conduct</a>.
 </p>
 
+## Community Health Files
+
+Organization-wide default community health files are stored in the [`/docs`](/docs) directory:
+
+- [Support Resources](/docs/SUPPORT.md) - Links shown in issue/PR sidebars
+- [Issue Templates](/docs/.github/ISSUE_TEMPLATE/) - Default bug report and feature request templates
+- [PR Template](/docs/.github/PULL_REQUEST_TEMPLATE/pull_request_template.md) - Default pull request template
+- [Contributors](/docs/CONTRIBUTORS.md) - Project-wide contributor recognition
+
+Individual repositories can override these by adding their own files in their local `.github/` directory.
+
